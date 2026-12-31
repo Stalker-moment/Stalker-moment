@@ -1,123 +1,104 @@
-<p align='center'><a href="https://github.com/Stalker-moment"><img height="200" src="https://i.ibb.co/pbLFH1q/bug-nobg.gif"></a>&nbsp;&nbsp;</p>
-<h1 align="center"><b>Hi there</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
-<h3 align="center">I'm <b>Tierkun</b> (18 y.o) ! 😎</h3>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
-
-<h2 align="center"><img src="assets/contact_me.gif" width="35px"/><b>Connect with me</b></h2>
-   
-<br>
-<br>
-
 <div align="center">
-   <a href="https://github.com/Stalker-moment" target="_blank"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="Github"/></a>
-   <a href="https://instagram.com/tierkunn_" target="_blank"><img src="https://img.shields.io/badge/instagram-%2397169e.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-   <a href="https://t.me/@tierkundev" target="_blank"><img src="https://img.shields.io/badge/telegram-%23184ccc.svg?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-   <a href="https://wa.me/6282134580805" target="_blank"><img src="https://img.shields.io/badge/whatsapp-%2317ad1e.svg?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-   <a href="https://twitter.com/Tierkun_dev" target="_blank"><img src="https://img.shields.io/badge/twitter-%232a65f7.svg?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-   <a href="https://www.linkedin.com/in/tiersinyo" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  </div>
-
-<br><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-<h2 align="center"><img src="assets/about_me.gif" width="20px">&nbsp;&nbsp;<b>About me</b></h2>
-
-```javascript
-class Me {
-  pronouns = "He" || "Him";
-  skills = ["IoT", "Robotic", "Databases", "Git", "Linux", "REST APIs"];
-  constructor(currentlyLearning) {
-    this.skills.push(currentlyLearning);
-  }
-  get education() {
-    return "SMK SMTI YOGYAKARTA majoring in mechatronics";
-  }
-}
-let Tierkun = new Me("Profile");
-```
-
-<br><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-<h2 align="center"><img src="assets/skills.gif" width="25px">&nbsp;&nbsp;<b>Learning Something</b></h2>
-
-<div align="center">
-<br>
-   
-   <a href="https://www.javascript.com/" target="_blank"><img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Javascript"/></a>
-   <a href="https://www.python.org" target="_blank"><img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" alt="Python"/></a> 
-   ![C](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-   ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-   ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-   ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-   ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-   ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-   ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-   ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-   ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-   ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-   ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-   ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-   ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-   ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-   ![Prisma](https://img.shields.io/badge/Prisma-0b0045?style=for-the-badge&logo=prisma&logoColor=white)
-   ![MongoDB](https://img.shields.io/badge/MongoDB-2e2d2b?style=for-the-badge&logo=mongodb&logoColor=green)
-   ![Git](https://img.shields.io/badge/git-F6F6F6.svg?style=for-the-badge&logo=git&logoColor=orange)
-   ![GitHub](https://img.shields.io/badge/GitHub-020202.svg?style=for-the-badge&logo=github&logoColor=white)
-   ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078D7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-   <a href="https://www.jetbrains.com/" target="_blank"><img src="https://img.shields.io/badge/JetBrains-FFA500.svg?style=for-the-badge&logo=jetbrains&logoColor=white" alt="JetBrains"/></a>
-   <a href="https://www.arduino.cc/" target="_blank"><img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino"/></a>
-   <a href="https://www.raspberrypi.org/" target="_blank"><img src="https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi" alt="Raspberry Pi"/></a>
-   ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-   ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white)
-   ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-   ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-
-</div>
-
-<div align="center">
-  <h3>🎶 Vibing to (Spotify)</h3>
-  <div>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://spotifynow.tierkun.my.id/" target="_blank">
-      <img src="https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify">
-    </a>
-  </div>
-  <br>
- <a href="https://spotifynow.tierkun.my.id/" target="_blank">
-    <img src="https://spotify-new-read-me.vercel.app/api/spotify?background_color=0d1117&border_color=ffffff" alt="Spotify">
+  <a href="https://tierkun.my.id" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+      <img alt="Muhammad Tier Sinyo — Electrical Engineering & Software Systems" src="assets/header-dark.svg" width="100%" />
+    </picture>
   </a>
 </div>
 
+<p align="center">
+  <a href="https://tierkun.my.id" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-tierkun.my.id-0D1117?style=flat-square&logo=vercel&logoColor=F0F6FC" alt="Portfolio" /></a>
+  <a href="https://svaris.my.id/app/user/tiersinyo" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Svaris-@tiersinyo-E86A33?style=flat-square&logo=musicbrainz&logoColor=FFFFFF" alt="Svaris Profile" /></a>
+  <a href="https://www.linkedin.com/in/tiersinyo" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-tiersinyo-0A66C2?style=flat-square&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/Tierkun_dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X-@Tierkun__dev-161B22?style=flat-square&logo=x&logoColor=FFFFFF" alt="X / Twitter" /></a>
+  <a href="https://instagram.com/tierkunn_" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-@tierkunn__-161B22?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram" /></a>
+  <a href="https://t.me/tierkundev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Telegram-@tierkundev-26A5E4?style=flat-square&logo=telegram&logoColor=FFFFFF" alt="Telegram" /></a>
+</p>
+
+---
+
+### Overview
+
+Electrical Engineering undergraduate at **Universitas Sebelas Maret (UNS)** and Mechatronics alumnus of **SMK SMTI Yogyakarta**. Focused on building end-to-end systems that bridge cross-platform software, applied AI, and embedded hardware.
+
+- Building **[Svaris](https://svaris.my.id)** — an independent multi-platform music streaming and social audio ecosystem across Next.js Web, native Flutter Windows & Android clients, and a Bun + PostgreSQL real-time backend.
+- Engineering **[Wattara](https://wattara.tierkun.com)** — single-sensor electrical load disaggregation (NILM) hardware and Fixed-Dictionary Bounded NNLS telemetry platform.
+- Developing event computer-vision pipelines (**InsightFace ArcFace 512-d**, `pgvector`), C++17 systems tools, and embedded IoT controllers.
+- Maintaining self-hosted Linux production services, Cloudflare Tunnel infrastructure, and automated CI/CD release pipelines.
+
+---
+
+### Live Listening — Powered by Svaris
+
 <div align="center">
-  <h3>🎶 Vibing to (YT Music)</h3>
-  <div>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://playnow.tierkun.my.id/" target="_blank">
-      <img src="https://img.shields.io/badge/YouTube_Music-FF0000?style=for-the-badge&logo=youtube-music&logoColor=white" alt="YouTube Music">
-    </a>
-  </div>
-  <br>
-  &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://playnow.tierkun.my.id/" target="_blank">
-    <img src="https://ytnow.tierkun.my.id/api/spotify?background_color=0d1117&border_color=ffffff" alt="Currently Playing">
+  <a href="https://svaris.my.id/app/user/tiersinyo" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://svaris.my.id/api/v1/social/readme-card/tiersinyo?theme=github" />
+      <source media="(prefers-color-scheme: light)" srcset="https://svaris.my.id/api/v1/social/readme-card/tiersinyo?theme=light" />
+      <img alt="Svaris Live Now Playing and Recently Played — @tiersinyo" src="https://svaris.my.id/api/v1/social/readme-card/tiersinyo?theme=github" width="100%" />
+    </picture>
   </a>
+  <br />
+  <sub>
+    Real-time playback &amp; recently played telemetry served directly by <b>Svaris API</b> &nbsp;·&nbsp;
+    <a href="https://svaris.my.id/app/user/tiersinyo">Profile</a> &nbsp;·&nbsp;
+    <a href="https://svaris.my.id/app">Web Player</a> &nbsp;·&nbsp;
+    <a href="https://svaris.my.id/download">Windows &amp; Android App</a> &nbsp;·&nbsp;
+    <a href="https://svaris.my.id/status">System Status</a>
+  </sub>
 </div>
 
-<br><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+---
 
-<h2 align="center"><img src="assets/stats.gif" width="35px"/><b> Github Stats </b></h2>
+### Selected Projects
 
-###
+| Project | Domain | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| **[Svaris Music](https://github.com/Stalker-moment/svaris-music)** · [Live](https://svaris.my.id) | Audio &amp; Social Platform | `Next.js 16` `Flutter` `Bun` `Hono` `PostgreSQL` | Cross-platform Web, native Windows EXE &amp; Android APK with 7-provider word-synced lyrics, WebSocket Jam &amp; Connect, and OAuth 2.0 Developer Portal. |
+| **[Wattara](https://github.com/Stalker-moment/wattara)** · [Live](https://wattara.tierkun.com) | NILM &amp; Power Telemetry | `TypeScript` `Bounded NNLS` `Hardware` | Single-sensor electrical load disaggregation system validated on 8-day continuous field telemetry with 39/39 passing unit tests. |
+| **[CAM. / PowerPlay 3.0](https://github.com/Stalker-moment/PowerPlay-Photobooth)** | Event AI &amp; Photobooth | `Next.js 16` `FastAPI` `InsightFace` `pgvector` | Commercial photobooth, QR claim portal, Google Drive auto-sync, and 512-d ArcFace cosine-similarity face gallery. |
+| **[StockWatch](https://github.com/Stalker-moment/StockWatch)** | Market Systems | `C++17` `TypeScript` `Next.js 16` | Real-time IDX / IHSG market monitor combining a C++17 console engine, local API server, candlestick charts, and portfolio simulation. |
+| **[MediBrief](https://github.com/Stalker-moment/MedBrief-Task-IBM)** | Applied AI | `TypeScript` `Gemini` `DeepSeek` | Multi-provider clinical record summarization and structured patient education assistant (IBM Capstone). |
+| **[SolarHome](https://github.com/Stalker-moment/Solarhome-System)** · **[NatsLock](https://github.com/Stalker-moment/NatsLock_API)** | Embedded &amp; IoT | `C++` `ESP8266` `Arduino Mega` `REST API` | Solar-powered smart home controller and OTP-authenticated smart locker hardware &amp; backend ecosystem. |
+
+---
+
+### Technical Stack
+
+| Discipline | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `C++17` · `Python` · `Dart` · `SQL` |
+| **Web &amp; Native Clients** | `Next.js 16` · `React` · `Tailwind CSS` · `Flutter` (Windows &amp; Android) · `Vue` |
+| **Backend &amp; Realtime** | `Bun` · `Hono` · `Node.js` · `FastAPI` · `Express` · `WebSocket` · `OAuth 2.0 / REST` |
+| **Databases &amp; Search** | `PostgreSQL` · `pgvector` · `SQLite` · `Prisma` · `MongoDB` · `Firebase` |
+| **AI &amp; Signal Processing** | `InsightFace` · `OpenCV` · `TensorFlow` · `Keras` · `NumPy` · `Pandas` |
+| **Embedded &amp; Hardware** | `Arduino` · `ESP8266` · `Raspberry Pi` · `Mechatronics` · `KiCad PCB` · `NILM Sensors` |
+| **Infrastructure &amp; CI/CD** | `Linux VPS` · `Cloudflare Tunnel` · `Docker` · `GitHub Actions` · `Systemd` · `DigitalOcean` · `Azure` |
+
+---
+
+### GitHub Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=stalker-moment&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=stalker-moment&locale=en&mode=daily&theme=radical&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=stalker-moment&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=radical&hide_border=false" height="150" alt="languages graph"  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Stalker-moment&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Stalker-moment&theme=default" />
+    <img alt="GitHub Profile Activity Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Stalker-moment&theme=github_dark" width="100%" />
+  </picture>
 </div>
 
-###
-
-<div align="center">
-  <img align="center" src="https://github-profile-trophy.vercel.app/?username=stalker-moment&title=MultipleLang,Repositories,Stars,Followers,Issues,Commits,Puller&row=2&column=3&layout=compact&theme=synthwave&no-frame=true&no-bg=true" width="450" alt="stalker-moment"/>
-</div>
-
-###
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Stalker-moment&background=0D1117&border=30363D&ring=E86A33&fire=E86A33&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&border_radius=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Stalker-moment&background=FFFFFF&border=D0D7DE&ring=D1531E&fire=D1531E&currStreakLabel=1F2328&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=6E7681&border_radius=8" />
+    <img alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=Stalker-moment&background=0D1117&border=30363D&ring=E86A33&fire=E86A33&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&border_radius=8" height="172" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Stalker-moment&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Stalker-moment&theme=default" />
+    <img alt="Top Languages by Repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Stalker-moment&theme=github_dark" height="172" />
+  </picture>
+</p>

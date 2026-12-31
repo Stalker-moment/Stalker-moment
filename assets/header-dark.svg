@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="Muhammad Tier Sinyo — Electrical Engineering and Software Systems">
+  <title>Muhammad Tier Sinyo (Tierkun) — Electrical Engineering &amp; Software Systems</title>
+  <defs>
+    <pattern id="dotGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.65" />
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="1" />
+      <stop offset="45%" stop-color="#0D1117" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E86A33" stop-opacity="0.1" />
+      <stop offset="45%" stop-color="#E86A33" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#E86A33" stop-opacity="0.2" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="839" height="175" rx="12" fill="#0D1117" stroke="#30363D" />
+
+  <!-- Subtle Technical Dot Grid on Right Half -->
+  <rect x="460" y="1" width="379" height="128" rx="11" fill="url(#dotGrid)" />
+  <rect x="460" y="1" width="379" height="128" fill="url(#gridFade)" />
+
+  <!-- Precision Oscilloscope / Audio-Electrical Harmonic Trace -->
+  <path d="M510 74 C535 74, 545 46, 568 46 C590 46, 598 98, 622 98 C646 98, 654 32, 678 32 C702 32, 710 106, 734 106 C756 106, 766 58, 788 58 C802 58, 810 74, 822 74" fill="none" stroke="url(#waveStroke)" stroke-width="1.75" stroke-linecap="round" />
+  <line x1="510" y1="74" x2="822" y2="74" stroke="#30363D" stroke-width="1" stroke-dasharray="3 4" />
+  <circle cx="678" cy="32" r="3" fill="#E86A33" />
+  <circle cx="734" cy="106" r="2.5" fill="#E86A33" fill-opacity="0.7" />
+  <text x="816" y="24" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.2" fill="#6E7681">SIGNAL · SYSTEMS</text>
+
+  <!-- Eyebrow Status -->
+  <circle cx="32" cy="36" r="3.5" fill="#3FB950" />
+  <text x="44" y="39.5" class="mono" font-size="10" font-weight="600" letter-spacing="1.8" fill="#8B949E">ELECTRICAL ENGINEERING · FULL-STACK &amp; EMBEDDED</text>
+
+  <!-- Name & Handle -->
+  <text x="28" y="80" class="sans" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#F0F6FC">Muhammad Tier Sinyo</text>
+  <text x="28" y="106" class="mono" font-size="12.5" fill="#E86A33">Tierkun</text>
+  <text x="92" y="106" class="mono" font-size="12.5" fill="#6E7681">/</text>
+  <text x="108" y="106" class="mono" font-size="12.5" fill="#8B949E">@Stalker-moment</text>
+
+  <!-- Bottom Telemetry Strip -->
+  <rect x="1" y="129" width="838" height="46" rx="11" fill="#161B22" />
+  <rect x="1" y="129" width="838" height="12" fill="#161B22" />
+  <line x1="1" y1="129" x2="839" y2="129" stroke="#21262D" />
+
+  <text x="28" y="156" class="mono" font-size="10.5" fill="#8B949E">Universitas Sebelas Maret (UNS) · Surakarta &amp; Yogyakarta, ID</text>
+  <text x="812" y="156" text-anchor="end" class="mono" font-size="10.5" fill="#F0F6FC">tierkun.my.id  ·  svaris.my.id</text>
+</svg>
