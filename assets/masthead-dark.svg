@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" role="img" aria-label="Muhammad Tier Sinyo — Software, Audio &amp; Embedded Systems">
+  <title>Muhammad Tier Sinyo (Tierkun)</title>
+  <defs>
+    <linearGradient id="mhBg_dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111114" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <linearGradient id="mhSheen_dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="mhLight_dark" cx="84%" cy="38%" r="34%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="mhClip_dark"><rect x="1" y="1" width="898" height="212" rx="15" /></clipPath>
+    <style>
+      
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      .ring-cw { transform-box: fill-box; transform-origin: center; animation: rotCW 28s linear infinite; }
+      .ring-ccw { transform-box: fill-box; transform-origin: center; animation: rotCCW 40s linear infinite; }
+      .glint { animation: sheenGlide 8s ease-in-out infinite; }
+      @keyframes rotCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes rotCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes sheenGlide { 0% { transform: translateX(-280px); } 100% { transform: translateX(920px); } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="213" rx="16" fill="url(#mhBg_dark)" stroke="#222226" />
+
+  <g clip-path="url(#mhClip_dark)">
+    <rect x="0" y="0" width="900" height="214" fill="url(#mhLight_dark)" />
+
+    <!-- Subtle Brushed-Metal Top Edge Glint -->
+    <rect class="glint" x="0" y="0.5" width="260" height="1.2" fill="url(#mhSheen_dark)" />
+
+    <!-- Left Editorial Typography -->
+    <text x="38" y="46" class="mono" font-size="10" letter-spacing="2.4" fill="#71717A">SURAKARTA · INDONESIA</text>
+    <text x="36" y="96" class="sans" font-size="36" font-weight="600" letter-spacing="-1.1" fill="#FAFAFA">Muhammad Tier Sinyo</text>
+    <text x="38" y="126" class="sans" font-size="14" font-weight="400" fill="#A1A1AA">Electrical Engineering, UNS  —  Software, Audio &amp; Embedded Systems</text>
+
+    <!-- Right Minimalist Precision Bezel / Monochrome Tourbillon Sculpture -->
+    <g transform="translate(768, 82)">
+      <!-- Static Precision Hairline Calibration Ticks -->
+      <line x1="0" y1="-60" x2="0" y2="-54" stroke="#3F3F46" stroke-width="0.9" />
+      <line x1="0" y1="54" x2="0" y2="60" stroke="#3F3F46" stroke-width="0.9" />
+      <line x1="-60" y1="0" x2="-54" y2="0" stroke="#3F3F46" stroke-width="0.9" />
+      <line x1="54" y1="0" x2="60" y2="0" stroke="#3F3F46" stroke-width="0.9" />
+
+      <circle cx="0" cy="0" r="52" fill="none" stroke="#222226" stroke-width="0.9" />
+      <circle cx="0" cy="0" r="36" fill="none" stroke="#1B1B1F" stroke-width="0.9" />
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#222226" stroke-width="0.8" />
+
+      <!-- Slowly Rotating Outer Specular Arc -->
+      <g class="ring-cw">
+        <path d="M 0 -52 A 52 52 0 0 1 45 -26" fill="none" stroke="#FAFAFA" stroke-opacity="0.7" stroke-width="1.2" stroke-linecap="round" />
+        <circle cx="45" cy="-26" r="2.2" fill="#FAFAFA" />
+      </g>
+
+      <!-- Counter-Rotating Inner Precision Ring -->
+      <g class="ring-ccw">
+        <circle cx="0" cy="0" r="36" fill="none" stroke="#71717A" stroke-opacity="0.45" stroke-width="0.9" stroke-dasharray="14 28 4 28" />
+        <path d="M 0 20 A 20 20 0 0 1 -17.3 -10" fill="none" stroke="#A1A1AA" stroke-opacity="0.6" stroke-width="1" stroke-linecap="round" />
+      </g>
+
+      <circle cx="0" cy="0" r="2.5" fill="#A1A1AA" />
+    </g>
+
+    <!-- Bottom Hairline Metadata Strip -->
+    <line x1="36" y1="158" x2="864" y2="158" stroke="#1B1B1F" />
+    <text x="38" y="187" class="mono" font-size="10.5" letter-spacing="0.6" fill="#71717A">Tierkun  ·  @Stalker-moment</text>
+    <text x="862" y="187" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.4" fill="#A1A1AA">tierkun.my.id   ·   svaris.my.id</text>
+  </g>
+</svg>

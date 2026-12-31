@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="154" viewBox="0 0 440 154" role="img" aria-label="Svaris Music">
+  <title>Svaris Music</title>
+  <defs>
+    <linearGradient id="wkBg_svaris_dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111114" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <linearGradient id="wkSheen_svaris_dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      
+      .ma-b { transform-box: fill-box; transform-origin: bottom center; animation: maWave 1.4s ease-in-out infinite alternate; }
+      @keyframes maWave { 0% { transform: scaleY(0.28); } 100% { transform: scaleY(1); } }
+    
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="439" height="153" rx="14" fill="url(#wkBg_svaris_dark)" stroke="#222226" />
+  <line x1="40" y1="0.75" x2="400" y2="0.75" stroke="url(#wkSheen_svaris_dark)" stroke-width="1" />
+
+  <!-- Top Row -->
+  <text x="24" y="32" class="mono" font-size="10" fill="#3F3F46">01</text>
+  <text x="48" y="32" class="mono" font-size="9.5" letter-spacing="1.6" fill="#71717A">AUDIO PLATFORM</text>
+  <text x="416" y="32" text-anchor="end" class="mono" font-size="10" fill="#A1A1AA">svaris.my.id ↗</text>
+
+  <!-- Title & Crisp One-Liner -->
+  <text x="24" y="69" class="sans" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#FAFAFA">Svaris Music</text>
+  <text x="24" y="92" class="sans" font-size="12.5" fill="#A1A1AA">Cross-platform streaming, word-synced lyrics &amp; realtime Jam.</text>
+
+  <!-- Bottom Hairline + Stack + Whisper Micro-Signature -->
+  <line x1="24" y1="110" x2="416" y2="110" stroke="#1B1B1F" />
+  <text x="24" y="132" class="mono" font-size="10" fill="#71717A">Next.js 16 · Flutter · Bun · PostgreSQL</text>
+  <rect class="ma-b" x="372" y="122" width="1.8" height="12" rx="0.9" fill="#A1A1AA" fill-opacity="0.75" style="animation-duration:0.90s;animation-delay:0.00s" /><rect class="ma-b" x="378.5" y="122" width="1.8" height="12" rx="0.9" fill="#A1A1AA" fill-opacity="0.45" style="animation-duration:1.15s;animation-delay:0.11s" /><rect class="ma-b" x="385" y="122" width="1.8" height="12" rx="0.9" fill="#A1A1AA" fill-opacity="0.75" style="animation-duration:1.40s;animation-delay:0.22s" /><rect class="ma-b" x="391.5" y="122" width="1.8" height="12" rx="0.9" fill="#A1A1AA" fill-opacity="0.45" style="animation-duration:1.65s;animation-delay:0.33s" /><rect class="ma-b" x="398" y="122" width="1.8" height="12" rx="0.9" fill="#A1A1AA" fill-opacity="0.75" style="animation-duration:0.90s;animation-delay:0.44s" /><rect class="ma-b" x="404.5" y="122" width="1.8" height="12" rx="0.9" fill="#A1A1AA" fill-opacity="0.45" style="animation-duration:1.15s;animation-delay:0.55s" /><rect class="ma-b" x="411" y="122" width="1.8" height="12" rx="0.9" fill="#A1A1AA" fill-opacity="0.75" style="animation-duration:1.40s;animation-delay:0.66s" />
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="154" viewBox="0 0 440 154" role="img" aria-label="Wattara">
+  <title>Wattara</title>
+  <defs>
+    <linearGradient id="wkBg_wattara_light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAFAFA" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <linearGradient id="wkSheen_wattara_light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#09090B" stop-opacity="0" />
+      <stop offset="50%" stop-color="#09090B" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      
+      .ma-flow { stroke-dasharray: 14 48; animation: maSlide 2.6s linear infinite; }
+      @keyframes maSlide { from { stroke-dashoffset: 62; } to { stroke-dashoffset: 0; } }
+    
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="439" height="153" rx="14" fill="url(#wkBg_wattara_light)" stroke="#E4E4E7" />
+  <line x1="40" y1="0.75" x2="400" y2="0.75" stroke="url(#wkSheen_wattara_light)" stroke-width="1" />
+
+  <!-- Top Row -->
+  <text x="24" y="32" class="mono" font-size="10" fill="#A1A1AA">02</text>
+  <text x="48" y="32" class="mono" font-size="9.5" letter-spacing="1.6" fill="#71717A">NILM &amp; TELEMETRY</text>
+  <text x="416" y="32" text-anchor="end" class="mono" font-size="10" fill="#52525B">wattara.tierkun.com ↗</text>
+
+  <!-- Title & Crisp One-Liner -->
+  <text x="24" y="69" class="sans" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#09090B">Wattara</text>
+  <text x="24" y="92" class="sans" font-size="12.5" fill="#52525B">Single-sensor electrical load disaggregation via Bounded NNLS.</text>
+
+  <!-- Bottom Hairline + Stack + Whisper Micro-Signature -->
+  <line x1="24" y1="110" x2="416" y2="110" stroke="#ECECEF" />
+  <text x="24" y="132" class="mono" font-size="10" fill="#71717A">TypeScript · Linear Algebra · Hardware</text>
+  
+      <path d="M 366 128 Q 373 120 380 128 T 394 128 T 408 128 T 416 128" fill="none" stroke="#A1A1AA" stroke-width="1" />
+      <path class="ma-flow" d="M 366 128 Q 373 120 380 128 T 394 128 T 408 128 T 416 128" fill="none" stroke="#09090B" stroke-width="1.3" stroke-linecap="round" />
+    
+</svg>
