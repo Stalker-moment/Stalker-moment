@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="88" viewBox="0 0 900 88" role="img" aria-label="Footer — Crafted by Tierkun">
+  <title>Tierkun — Crafted in Surakarta &amp; Yogyakarta, Indonesia</title>
+  <defs>
+    <clipPath id="fClip_light"><rect x="1" y="1" width="898" height="86" rx="13" /></clipPath>
+    <style>
+      
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      .wave-a { animation: driftA 9s linear infinite; }
+      .wave-b { animation: driftB 13s linear infinite; }
+      @keyframes driftA { from { transform: translateX(0px); } to { transform: translateX(-450px); } }
+      @keyframes driftB { from { transform: translateX(-450px); } to { transform: translateX(0px); } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="87" rx="14" fill="#FFFFFF" stroke="#D0D7DE" />
+  <g clip-path="url(#fClip_light)">
+    <path class="wave-a" d="M 0 58 Q 112 34 225 58 T 450 58 T 675 58 T 900 58 T 1125 58 T 1350 58 L 1350 92 L 0 92 Z" fill="#D1531E" fill-opacity="0.08" />
+    <path class="wave-b" d="M 0 66 Q 112 46 225 66 T 450 66 T 675 66 T 900 66 T 1125 66 T 1350 66 L 1350 92 L 0 92 Z" fill="#1A7F37" fill-opacity="0.07" />
+    <text x="450" y="38" text-anchor="middle" class="serif" font-style="italic" font-size="16" fill="#1F2328">“Engineering systems that feel alive — from silicon traces to studio sound.”</text>
+    <text x="450" y="64" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.2" fill="#57606A">TIERKUN  ·  SURAKARTA &amp; YOGYAKARTA, ID  ·  TIERKUN.MY.ID</text>
+  </g>
+</svg>

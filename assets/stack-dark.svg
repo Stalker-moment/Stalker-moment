@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-label="Technical Architecture Patch-Bay">
+  <title>Tierkun Technical Stack — Hardware &amp; Software Patch-Bay</title>
+  <defs>
+    <style>
+      
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      .bus-flow { stroke-dasharray: 28 220; animation: busMove 3.2s linear infinite; }
+      .bus-flow-b { stroke-dasharray: 24 220; animation: busMoveRev 3.8s linear infinite; }
+      @keyframes busMove { from { stroke-dashoffset: 248; } to { stroke-dashoffset: 0; } }
+      @keyframes busMoveRev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 244; } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="235" rx="14" fill="#0D1117" stroke="#30363D" />
+
+  <!-- Top Header Strip -->
+  <text x="24" y="31" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#F0F6FC">ENGINEERING PATCH-BAY</text>
+  <text x="876" y="31" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1" fill="#6E7681">FULL-STACK  ⇄  REALTIME  ⇄  AI  ⇄  EMBEDDED</text>
+
+  <!-- Inter-Module Animated Signal Bus -->
+  <line x1="222" y1="130" x2="242" y2="130" stroke="#30363D" stroke-width="2" />
+  <line x1="440" y1="130" x2="460" y2="130" stroke="#30363D" stroke-width="2" />
+  <line x1="658" y1="130" x2="678" y2="130" stroke="#30363D" stroke-width="2" />
+  <line x1="123" y1="220" x2="777" y2="220" stroke="#21262D" stroke-width="1.5" />
+  <path class="bus-flow" d="M 123 208 L 123 220 L 777 220 L 777 208" fill="none" stroke="#E86A33" stroke-width="2" stroke-linecap="round" />
+  <path class="bus-flow-b" d="M 341 208 L 341 220 L 559 220 L 559 208" fill="none" stroke="#3FB950" stroke-width="2" stroke-linecap="round" />
+
+  
+    <g>
+      <rect x="24" y="52" width="198" height="156" rx="10" fill="#161B22" stroke="#30363D" />
+      <rect x="25" y="53" width="196" height="32" rx="9" fill="#1C2128" />
+      <rect x="25" y="75" width="196" height="10" fill="#1C2128" />
+      <line x1="25" y1="85" x2="221" y2="85" stroke="#21262D" />
+      <circle cx="40" cy="69" r="3.2" fill="#E86A33" />
+      <text x="52" y="72.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1" fill="#F0F6FC">01 · CLIENT &amp; NATIVE</text>
+      <circle cx="40" cy="108" r="1.8" fill="#E86A33" fill-opacity="0.7" />
+             <text x="50" y="111.5" class="mono" font-size="11" fill="#F0F6FC">TypeScript · Dart</text><circle cx="40" cy="134" r="1.8" fill="#E86A33" fill-opacity="0.7" />
+             <text x="50" y="137.5" class="mono" font-size="11" fill="#8B949E">Next.js 16 · React</text><circle cx="40" cy="160" r="1.8" fill="#E86A33" fill-opacity="0.7" />
+             <text x="50" y="163.5" class="mono" font-size="11" fill="#8B949E">Flutter (Win &amp; APK)</text><circle cx="40" cy="186" r="1.8" fill="#E86A33" fill-opacity="0.7" />
+             <text x="50" y="189.5" class="mono" font-size="11" fill="#8B949E">Tailwind · Vue.js</text>
+    </g>
+    <g>
+      <rect x="242" y="52" width="198" height="156" rx="10" fill="#161B22" stroke="#30363D" />
+      <rect x="243" y="53" width="196" height="32" rx="9" fill="#1C2128" />
+      <rect x="243" y="75" width="196" height="10" fill="#1C2128" />
+      <line x1="243" y1="85" x2="439" y2="85" stroke="#21262D" />
+      <circle cx="258" cy="69" r="3.2" fill="#3FB950" />
+      <text x="270" y="72.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1" fill="#F0F6FC">02 · REALTIME &amp; DATA</text>
+      <circle cx="258" cy="108" r="1.8" fill="#3FB950" fill-opacity="0.7" />
+             <text x="268" y="111.5" class="mono" font-size="11" fill="#F0F6FC">Bun · Hono · Node</text><circle cx="258" cy="134" r="1.8" fill="#3FB950" fill-opacity="0.7" />
+             <text x="268" y="137.5" class="mono" font-size="11" fill="#8B949E">FastAPI · Express</text><circle cx="258" cy="160" r="1.8" fill="#3FB950" fill-opacity="0.7" />
+             <text x="268" y="163.5" class="mono" font-size="11" fill="#8B949E">PostgreSQL · pgvector</text><circle cx="258" cy="186" r="1.8" fill="#3FB950" fill-opacity="0.7" />
+             <text x="268" y="189.5" class="mono" font-size="11" fill="#8B949E">WebSocket · OAuth 2</text>
+    </g>
+    <g>
+      <rect x="460" y="52" width="198" height="156" rx="10" fill="#161B22" stroke="#30363D" />
+      <rect x="461" y="53" width="196" height="32" rx="9" fill="#1C2128" />
+      <rect x="461" y="75" width="196" height="10" fill="#1C2128" />
+      <line x1="461" y1="85" x2="657" y2="85" stroke="#21262D" />
+      <circle cx="476" cy="69" r="3.2" fill="#58A6FF" />
+      <text x="488" y="72.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1" fill="#F0F6FC">03 · AI &amp; SIGNALS</text>
+      <circle cx="476" cy="108" r="1.8" fill="#58A6FF" fill-opacity="0.7" />
+             <text x="486" y="111.5" class="mono" font-size="11" fill="#F0F6FC">Python · C++17</text><circle cx="476" cy="134" r="1.8" fill="#58A6FF" fill-opacity="0.7" />
+             <text x="486" y="137.5" class="mono" font-size="11" fill="#8B949E">InsightFace · OpenCV</text><circle cx="476" cy="160" r="1.8" fill="#58A6FF" fill-opacity="0.7" />
+             <text x="486" y="163.5" class="mono" font-size="11" fill="#8B949E">TensorFlow · NumPy</text><circle cx="476" cy="186" r="1.8" fill="#58A6FF" fill-opacity="0.7" />
+             <text x="486" y="189.5" class="mono" font-size="11" fill="#8B949E">NILM · Bounded NNLS</text>
+    </g>
+    <g>
+      <rect x="678" y="52" width="198" height="156" rx="10" fill="#161B22" stroke="#30363D" />
+      <rect x="679" y="53" width="196" height="32" rx="9" fill="#1C2128" />
+      <rect x="679" y="75" width="196" height="10" fill="#1C2128" />
+      <line x1="679" y1="85" x2="875" y2="85" stroke="#21262D" />
+      <circle cx="694" cy="69" r="3.2" fill="#E86A33" />
+      <text x="706" y="72.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1" fill="#F0F6FC">04 · HARDWARE &amp; OPS</text>
+      <circle cx="694" cy="108" r="1.8" fill="#E86A33" fill-opacity="0.7" />
+             <text x="704" y="111.5" class="mono" font-size="11" fill="#F0F6FC">ESP8266 · Arduino</text><circle cx="694" cy="134" r="1.8" fill="#E86A33" fill-opacity="0.7" />
+             <text x="704" y="137.5" class="mono" font-size="11" fill="#8B949E">Raspberry Pi · KiCad</text><circle cx="694" cy="160" r="1.8" fill="#E86A33" fill-opacity="0.7" />
+             <text x="704" y="163.5" class="mono" font-size="11" fill="#8B949E">Linux VPS · Docker</text><circle cx="694" cy="186" r="1.8" fill="#E86A33" fill-opacity="0.7" />
+             <text x="704" y="189.5" class="mono" font-size="11" fill="#8B949E">Cloudflare · Actions</text>
+    </g>
+</svg>

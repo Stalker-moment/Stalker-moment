@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://tierkun.my.id" target="_blank" rel="noopener noreferrer">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-      <img alt="Muhammad Tier Sinyo — Electrical Engineering & Software Systems" src="assets/header-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+      <img alt="Tierkun — Muhammad Tier Sinyo · Electrical Engineering & Full-Stack Systems" src="assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -12,25 +12,20 @@
   <a href="https://tierkun.my.id" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-tierkun.my.id-0D1117?style=flat-square&logo=vercel&logoColor=F0F6FC" alt="Portfolio" /></a>
   <a href="https://svaris.my.id/app/user/tiersinyo" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Svaris-@tiersinyo-E86A33?style=flat-square&logo=musicbrainz&logoColor=FFFFFF" alt="Svaris Profile" /></a>
   <a href="https://www.linkedin.com/in/tiersinyo" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-tiersinyo-0A66C2?style=flat-square&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/Tierkun_dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X-@Tierkun__dev-161B22?style=flat-square&logo=x&logoColor=FFFFFF" alt="X / Twitter" /></a>
+  <a href="https://twitter.com/Tierkun_dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X-@Tierkun__dev-161B22?style=flat-square&logo=x&logoColor=FFFFFF" alt="X" /></a>
   <a href="https://instagram.com/tierkunn_" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-@tierkunn__-161B22?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram" /></a>
   <a href="https://t.me/tierkundev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Telegram-@tierkundev-26A5E4?style=flat-square&logo=telegram&logoColor=FFFFFF" alt="Telegram" /></a>
 </p>
 
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+    <img alt="" src="assets/divider-dark.svg" width="100%" />
+  </picture>
+</div>
 
-### Overview
-
-Electrical Engineering undergraduate at **Universitas Sebelas Maret (UNS)** and Mechatronics alumnus of **SMK SMTI Yogyakarta**. Focused on building end-to-end systems that bridge cross-platform software, applied AI, and embedded hardware.
-
-- Building **[Svaris](https://svaris.my.id)** — an independent multi-platform music streaming and social audio ecosystem across Next.js Web, native Flutter Windows & Android clients, and a Bun + PostgreSQL real-time backend.
-- Engineering **[Wattara](https://wattara.tierkun.com)** — single-sensor electrical load disaggregation (NILM) hardware and Fixed-Dictionary Bounded NNLS telemetry platform.
-- Developing event computer-vision pipelines (**InsightFace ArcFace 512-d**, `pgvector`), C++17 systems tools, and embedded IoT controllers.
-- Maintaining self-hosted Linux production services, Cloudflare Tunnel infrastructure, and automated CI/CD release pipelines.
-
----
-
-### Live Listening — Powered by Svaris
+### Live Audio Deck — Svaris (`@tiersinyo`)
 
 <div align="center">
   <a href="https://svaris.my.id/app/user/tiersinyo" target="_blank" rel="noopener noreferrer">
@@ -42,58 +37,85 @@ Electrical Engineering undergraduate at **Universitas Sebelas Maret (UNS)** and 
   </a>
   <br />
   <sub>
-    Real-time playback &amp; recently played telemetry served directly by <b>Svaris API</b> &nbsp;·&nbsp;
+    Self-hosted real-time telemetry &amp; recent playback from <b>Svaris</b> &nbsp;·&nbsp;
     <a href="https://svaris.my.id/app/user/tiersinyo">Profile</a> &nbsp;·&nbsp;
     <a href="https://svaris.my.id/app">Web Player</a> &nbsp;·&nbsp;
     <a href="https://svaris.my.id/download">Windows &amp; Android App</a> &nbsp;·&nbsp;
-    <a href="https://svaris.my.id/status">System Status</a>
+    <a href="https://svaris.my.id/status">Live Status</a>
   </sub>
 </div>
 
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+    <img alt="" src="assets/divider-dark.svg" width="100%" />
+  </picture>
+</div>
 
-### Selected Projects
+### Selected Works
 
-| Project | Domain | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| **[Svaris Music](https://github.com/Stalker-moment/svaris-music)** · [Live](https://svaris.my.id) | Audio &amp; Social Platform | `Next.js 16` `Flutter` `Bun` `Hono` `PostgreSQL` | Cross-platform Web, native Windows EXE &amp; Android APK with 7-provider word-synced lyrics, WebSocket Jam &amp; Connect, and OAuth 2.0 Developer Portal. |
-| **[Wattara](https://github.com/Stalker-moment/wattara)** · [Live](https://wattara.tierkun.com) | NILM &amp; Power Telemetry | `TypeScript` `Bounded NNLS` `Hardware` | Single-sensor electrical load disaggregation system validated on 8-day continuous field telemetry with 39/39 passing unit tests. |
-| **[CAM. / PowerPlay 3.0](https://github.com/Stalker-moment/PowerPlay-Photobooth)** | Event AI &amp; Photobooth | `Next.js 16` `FastAPI` `InsightFace` `pgvector` | Commercial photobooth, QR claim portal, Google Drive auto-sync, and 512-d ArcFace cosine-similarity face gallery. |
-| **[StockWatch](https://github.com/Stalker-moment/StockWatch)** | Market Systems | `C++17` `TypeScript` `Next.js 16` | Real-time IDX / IHSG market monitor combining a C++17 console engine, local API server, candlestick charts, and portfolio simulation. |
-| **[MediBrief](https://github.com/Stalker-moment/MedBrief-Task-IBM)** | Applied AI | `TypeScript` `Gemini` `DeepSeek` | Multi-provider clinical record summarization and structured patient education assistant (IBM Capstone). |
-| **[SolarHome](https://github.com/Stalker-moment/Solarhome-System)** · **[NatsLock](https://github.com/Stalker-moment/NatsLock_API)** | Embedded &amp; IoT | `C++` `ESP8266` `Arduino Mega` `REST API` | Solar-powered smart home controller and OTP-authenticated smart locker hardware &amp; backend ecosystem. |
+<p align="center">
+  <a href="https://svaris.my.id" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-svaris-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-svaris-light.svg" /><img alt="Svaris Music Ecosystem" src="assets/proj-svaris-dark.svg" width="49%" /></picture></a>
+  <a href="https://wattara.tierkun.com" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-wattara-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-wattara-light.svg" /><img alt="Wattara Load Disaggregation" src="assets/proj-wattara-dark.svg" width="49%" /></picture></a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/Stalker-moment/PowerPlay-Photobooth" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-cam-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-cam-light.svg" /><img alt="CAM. PowerPlay 3.0" src="assets/proj-cam-dark.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Stalker-moment/StockWatch" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-stockwatch-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-stockwatch-light.svg" /><img alt="StockWatch IDX Terminal" src="assets/proj-stockwatch-dark.svg" width="49%" /></picture></a>
+</p>
 
-### Technical Stack
-
-| Discipline | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript` · `C++17` · `Python` · `Dart` · `SQL` |
-| **Web &amp; Native Clients** | `Next.js 16` · `React` · `Tailwind CSS` · `Flutter` (Windows &amp; Android) · `Vue` |
-| **Backend &amp; Realtime** | `Bun` · `Hono` · `Node.js` · `FastAPI` · `Express` · `WebSocket` · `OAuth 2.0 / REST` |
-| **Databases &amp; Search** | `PostgreSQL` · `pgvector` · `SQLite` · `Prisma` · `MongoDB` · `Firebase` |
-| **AI &amp; Signal Processing** | `InsightFace` · `OpenCV` · `TensorFlow` · `Keras` · `NumPy` · `Pandas` |
-| **Embedded &amp; Hardware** | `Arduino` · `ESP8266` · `Raspberry Pi` · `Mechatronics` · `KiCad PCB` · `NILM Sensors` |
-| **Infrastructure &amp; CI/CD** | `Linux VPS` · `Cloudflare Tunnel` · `Docker` · `GitHub Actions` · `Systemd` · `DigitalOcean` · `Azure` |
-
----
-
-### GitHub Telemetry
+<p align="center">
+  <sub>
+    Also shipped:
+    <a href="https://github.com/Stalker-moment/MedBrief-Task-IBM"><b>MediBrief</b></a> (IBM AI Clinical Assistant) &nbsp;·&nbsp;
+    <a href="https://github.com/Stalker-moment/Solarhome-System"><b>SolarHome</b></a> (ESP8266 Solar IoT) &nbsp;·&nbsp;
+    <a href="https://github.com/Stalker-moment/NatsLock_API"><b>NatsLock</b></a> (OTP Smart Locker) &nbsp;·&nbsp;
+    <a href="https://github.com/Stalker-moment/svaris-music"><b>Svaris Releases</b></a>
+  </sub>
+</p>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Stalker-moment&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Stalker-moment&theme=default" />
-    <img alt="GitHub Profile Activity Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Stalker-moment&theme=github_dark" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+    <img alt="" src="assets/divider-dark.svg" width="100%" />
+  </picture>
+</div>
+
+### Architecture &amp; Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img alt="Engineering Patch-Bay Stack" src="assets/stack-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+    <img alt="" src="assets/divider-dark.svg" width="100%" />
+  </picture>
+</div>
+
+### Contribution Signal
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stalker-moment/Stalker-moment/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Stalker-moment/Stalker-moment/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Stalker-moment/Stalker-moment/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Stalker-moment&background=0D1117&border=30363D&ring=E86A33&fire=E86A33&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&border_radius=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Stalker-moment&background=FFFFFF&border=D0D7DE&ring=D1531E&fire=D1531E&currStreakLabel=1F2328&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=6E7681&border_radius=8" />
-    <img alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=Stalker-moment&background=0D1117&border=30363D&ring=E86A33&fire=E86A33&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&border_radius=8" height="172" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Stalker-moment&background=0D1117&border=30363D&ring=E86A33&fire=E86A33&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Stalker-moment&background=FFFFFF&border=D0D7DE&ring=D1531E&fire=D1531E&currStreakLabel=1F2328&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=6E7681&border_radius=10" />
+    <img alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=Stalker-moment&background=0D1117&border=30363D&ring=E86A33&fire=E86A33&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&border_radius=10" height="172" />
   </picture>
   &nbsp;
   <picture>
@@ -102,3 +124,13 @@ Electrical Engineering undergraduate at **Universitas Sebelas Maret (UNS)** and 
     <img alt="Top Languages by Repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Stalker-moment&theme=github_dark" height="172" />
   </picture>
 </p>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+    <img alt="Tierkun Footer" src="assets/footer-dark.svg" width="100%" />
+  </picture>
+</div>

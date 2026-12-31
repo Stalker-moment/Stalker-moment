@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="204" viewBox="0 0 440 204" role="img" aria-label="Svaris Music Ecosystem">
+  <title>Svaris Music Ecosystem — Web, native Windows &amp; Android streaming with word-synced lyrics &amp; Jam.</title>
+  <defs>
+    <clipPath id="cClip_svaris_light"><rect x="1" y="1" width="438" height="202" rx="13" /></clipPath>
+    <style>
+      
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      
+    .sv-vinyl { transform-box: fill-box; transform-origin: center; animation: svSpin 8s linear infinite; }
+    .sv-bar { transform-box: fill-box; transform-origin: bottom center; animation: svEq 0.75s ease-in-out infinite alternate; }
+    .sv-lyric { animation: svSweep 3.2s ease-in-out infinite alternate; }
+    @keyframes svSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes svEq { 0% { transform: scaleY(0.18); } 100% { transform: scaleY(1); } }
+    @keyframes svSweep { 0% { width: 28px; } 100% { width: 120px; } }
+  
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="203" rx="14" fill="#FFFFFF" stroke="#D0D7DE" />
+  <g clip-path="url(#cClip_svaris_light)">
+    <!-- Top Animated Visual Stage (y=1..104) -->
+    <rect x="1" y="1" width="438" height="104" fill="#F6F8FA" />
+    
+    <g class="sv-vinyl">
+      <circle cx="74" cy="70" r="33" fill="#1C2128" stroke="#D0D7DE" stroke-width="1.2" />
+      <circle cx="74" cy="70" r="23" fill="none" stroke="#3B434E" stroke-width="0.8" />
+      <circle cx="74" cy="70" r="14" fill="none" stroke="#3B434E" stroke-width="0.8" />
+      <path d="M 74 42 A 28 28 0 0 1 101 66" fill="none" stroke="#D1531E" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="74" cy="70" r="10" fill="#D1531E" />
+      <circle cx="74" cy="70" r="3" fill="#1C2128" />
+    </g>
+    <rect class="sv-bar" x="166" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.95" style="animation-duration:0.55s;animation-delay:0.00s" /><rect class="sv-bar" x="178" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:1.25s;animation-delay:0.56s" /><rect class="sv-bar" x="190" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:1.11s;animation-delay:0.48s" /><rect class="sv-bar" x="202" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.95" style="animation-duration:0.97s;animation-delay:0.40s" /><rect class="sv-bar" x="214" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:0.83s;animation-delay:0.32s" /><rect class="sv-bar" x="226" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:0.69s;animation-delay:0.24s" /><rect class="sv-bar" x="238" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.95" style="animation-duration:0.55s;animation-delay:0.16s" /><rect class="sv-bar" x="250" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:1.25s;animation-delay:0.08s" /><rect class="sv-bar" x="262" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:1.11s;animation-delay:0.00s" /><rect class="sv-bar" x="274" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.95" style="animation-duration:0.97s;animation-delay:0.56s" /><rect class="sv-bar" x="286" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:0.83s;animation-delay:0.48s" /><rect class="sv-bar" x="298" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:0.69s;animation-delay:0.40s" /><rect class="sv-bar" x="310" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.95" style="animation-duration:0.55s;animation-delay:0.32s" /><rect class="sv-bar" x="322" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:1.25s;animation-delay:0.24s" /><rect class="sv-bar" x="334" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:1.11s;animation-delay:0.16s" /><rect class="sv-bar" x="346" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.95" style="animation-duration:0.97s;animation-delay:0.08s" /><rect class="sv-bar" x="358" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:0.83s;animation-delay:0.00s" /><rect class="sv-bar" x="370" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:0.69s;animation-delay:0.56s" /><rect class="sv-bar" x="382" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.95" style="animation-duration:0.55s;animation-delay:0.48s" /><rect class="sv-bar" x="394" y="54" width="6" height="38" rx="3" fill="#D1531E" fill-opacity="0.52" style="animation-duration:1.25s;animation-delay:0.40s" />
+    <rect x="166" y="40" width="128" height="5" rx="2.5" fill="#D8DEE4" />
+    <rect class="sv-lyric" x="166" y="40" width="80" height="5" rx="2.5" fill="#1A7F37" />
+  
+    <line x1="1" y1="105" x2="439" y2="105" stroke="#D8DEE4" />
+
+    <!-- Tag Pill Overlay -->
+    <rect x="16" y="14" width="146" height="21" rx="10.5" fill="#FFFFFF" fill-opacity="0.88" stroke="#D0D7DE" />
+    <circle cx="28" cy="24.5" r="3" fill="#D1531E" />
+    <text x="38" y="28" class="mono" font-size="9" font-weight="600" letter-spacing="0.8" fill="#57606A">FLAGSHIP AUDIO</text>
+
+    <!-- Link Pill Top Right -->
+    <text x="422" y="28" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#D1531E">svaris.my.id ↗</text>
+
+    <!-- Bottom Copy Block -->
+    <text x="18" y="131" class="sans" font-size="16" font-weight="700" fill="#1F2328">Svaris Music Ecosystem</text>
+    <text x="18" y="152" class="sans" font-size="12" fill="#57606A">Web, native Windows &amp; Android streaming with word-synced lyrics &amp; Jam.</text>
+
+    <!-- Footer Stack Telemetry -->
+    <line x1="18" y1="168" x2="422" y2="168" stroke="#D8DEE4" />
+    <text x="18" y="188" class="mono" font-size="10" fill="#6E7781">Next.js 16 · Flutter · Bun · Hono · PostgreSQL · WebSocket</text>
+  </g>
+</svg>
